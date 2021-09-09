@@ -91,4 +91,22 @@ SO here is the major part of the application where I wrote a code for each oncli
 
 ### _**STEP 3 :- (Output of the Application )**_
 
+Here are the outputs of the application based on various scenarios i.e a cases when player wins or a case when computer wins and a case when it is a tie. We can also observe the score getting changed each time based on game status i.e won/lose.
+<br>
+**Player Won :-**
+<br>
+![player won image](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/player%20won.png) 
+<br>
+
+**Computer Won :-**
+<br>
+--------------------- computer won edited ------------------
+<br>
+
+**Tie :-**
+<br>
+![game tie image](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/game%20tie.png)
+
+**You Check the live demo of the application here :- https://icp3rps.ccbp.tech/**
+
 
