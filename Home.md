@@ -15,7 +15,8 @@ I would firstly like to show the output of my task then I will be giving a detai
 **OUTPUT :-**
 ![Rock-paper-scissor game output](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/final%20output%201.PNG)
  <br>
-### **_**STEP 1:-**_** <br>
+
+### **_**STEP 1 (HTML and CSS code):-**_** <br>
  Firstly I have created the UI of the application using HTML and CSS. SO here I have create mainly 4 containers , those are header Container , Score Container , image container and finally output container.<br>
 _**Header Container:-**_ Header container includes the heading for the application. The below image and the css code will explain this.
 <br>
@@ -58,7 +59,7 @@ _**Output Container :-**_
 **Output of output container :-** <br>
 -------------- output container output ----------
 
-## STEP 2 :- 
+## _**STEP 2 (JavaScript Code)**_:- 
 **Declaring Variables :-**
  So after creating the static part of the application , I wrote JavaScript code to achieve dynamic nature to the code. So I have created a JavaScript file and linked it with HTML. So firstly I have declared all the variables in the JavaScript using the var and I have used concept of DOM (Document Object Model) to link it with HTML. The below image would show how I did it. I have even declared variables like player initial score , game status i.e which explains whether player has won or computer has won or is it a tie.
  <br>
@@ -88,6 +89,6 @@ SO here is the major part of the application where I wrote a code for each oncli
 ![onclick scissors button](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/onClick%20scessiors%20button%20code.PNG)
 <br>
 
-
+### _**STEP 3 :- (Output of the Application )**_
 
 
