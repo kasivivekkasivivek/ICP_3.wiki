@@ -68,7 +68,17 @@ So Initially when the application is started the score should be 0 and based on 
  
 _**Onclick function for Rock, paper , Scissor :-**_ 
 SO here is the major part of the application where I wrote a code for each onclick event of the button i.e for rock button , paper button and Scissors button. So I have used numbers for each rock ,paper and scissors and based on the number matching I have wrote the entire function for each click event. So to achieve this I have used math random function and below images would demonstrate this.
-
+<br>
+**Onclick Rock Button :- (onClick event)** <br>
+![onclick rock button code](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/onClick%20rock%20button%20code.PNG)
+<br>
+**Onclick PaperButton :- (onClick event)** <br>
+![onclick paper button](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/onClick%20paper%20button%20code.PNG)
+<br>
+**Onclick Scissors Button :- (onClick event)**
+<br>
+![onclick scissors button](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/onClick%20scessiors%20button%20code.PNG)
+<br>
 
 
 
