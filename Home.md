@@ -1,6 +1,6 @@
 ## Student and Course Details :-
-**Name :- Kasireddy Vivek Reddy** <br>
-**Email :- vknwh@umsystem.edu**<br>
+**Student Name :- Kasireddy Vivek Reddy** <br>
+**Student Email :- vknwh@umsystem.edu**<br>
 **course Name :- Web and Mobile Application Programming ( CSEE5590/CS490 )**<br>
 **Instructor Name :- Yeruva, Vijaya Kumari**<br>
 **coordinator Name :- Dr. Yugyung Lee**<br>
@@ -9,8 +9,9 @@
 
 # ICP_3 Rock-Paper_scissors Task :- 
 This is a JavaScript task where I have created a dynamic web application where the user can play the Rock-Paper-Scissors game. <br>
-_**Live Demo :- https://icp3rps.ccbp.tech/**_
-I would firstly like to show the output of my task then I will be giving a detailed explanation about each part of the code. <br><br><br>
+_**Live Demo :- <a href="https://icp3rps.ccbp.tech/" target="_blank">https://icp3rps.ccbp.tech/**_ </a><br> <br>
+
+I would firstly like to show the output of my task then I will be giving a detailed explanation about each part of the code. <br>
 **OUTPUT :-**
 ![Rock-paper-scissor game output](https://github.com/kasivivekkasivivek/ICP_3/blob/main/rock-paper-sessior/images/final%20output%201.PNG)
  <br>
